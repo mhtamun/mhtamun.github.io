@@ -302,7 +302,7 @@ export const portfolioData = {
       {
         title: "RJSC",
         description:
-          "Developed core modules for a government registration platform using Java Spring Boot, digitalizing business processes for Bangladeshi citizens.",
+          "Developed core modules for a USAID-funded government registration platform using Java Spring Boot, digitalizing business processes for Bangladeshi citizens.",
         category: "fullstack",
         icon: "fa-building",
         tags: [
@@ -378,7 +378,7 @@ export const portfolioData = {
       {
         title: "Tapp Water App",
         description:
-          "Developed Android apps for water utilities, enabling mobile monitoring and backend integration with Laravel for rural areas.",
+          "Android engineer and team lead for rural water-utility apps at TU Delft, enabling mobile monitoring and Laravel backend integration for communities in Bangladesh.",
         category: "mobile",
         icon: "fa-water",
         tags: ["Java", "Android", "PHP", "Laravel", "MVP", "Firebase", "Retrofit"],
@@ -386,7 +386,7 @@ export const portfolioData = {
           start: "May 2020",
           end: "Sep 2022",
         },
-        company: "Other Projects",
+        company: "TU Delft, Netherlands",
       },
       {
         title: "bKash Business App",
@@ -404,7 +404,7 @@ export const portfolioData = {
       {
         title: "OpenCRVS",
         description:
-          "Built React/TypeScript interfaces for UNDP OpenCRVS, enabling scalable birth/death registration across multiple countries.",
+          "Built React/TypeScript interfaces for UNDP OpenCRVS, a civil-registration platform monitored by UNICEF and funded by ADB, enabling scalable birth/death registration across multiple countries.",
         category: "fullstack",
         icon: "fa-id-card",
         tags: ["Node.js", "Hapi.js", "React", "PostgreSQL", "GraphQL", "Lerna"],

@@ -16,46 +16,43 @@ const Footer = ({ data }: FooterProps) => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="py-12 px-4 bg-gradient-to-r from-cyan-600 to-teal-600 text-white">
+    <footer className="py-14 px-4 md:px-6 border-t border-[var(--qb-line)] bg-[var(--qb-ink-elevated)]">
       <div className="container mx-auto">
-        <div className="flex flex-col md:flex-row justify-between items-center">
-          <div className="mb-6 md:mb-0">
-            <h2 className="text-2xl font-bold mb-2">{data.name}</h2>
-            <p className="text-cyan-100">{data.title}</p>
+        <div className="flex flex-col md:flex-row justify-between items-center gap-8">
+          <div className="text-center md:text-left">
+            <h2 className="font-display text-2xl text-[var(--qb-parchment)] mb-1">{data.name}</h2>
+            <p className="qb-label">{data.title}</p>
           </div>
 
-          <div className="flex space-x-4">
+          <div className="flex gap-5">
             <a
               href={`https://linkedin.com/in/${data.social.linkedin}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-all duration-300"
+              className="font-ui text-sm text-[var(--qb-muted)] hover:text-[var(--qb-parchment)] transition-colors"
             >
-              <i className="fab fa-linkedin-in"></i>
-              <span className="sr-only">LinkedIn</span>
+              LinkedIn
             </a>
             <a
               href={`https://github.com/${data.social.github}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-all duration-300"
+              className="font-ui text-sm text-[var(--qb-muted)] hover:text-[var(--qb-parchment)] transition-colors"
             >
-              <i className="fab fa-github"></i>
-              <span className="sr-only">GitHub</span>
+              GitHub
             </a>
             <a
               href={`mailto:${data.social.email}`}
-              className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-all duration-300"
+              className="font-ui text-sm text-[var(--qb-muted)] hover:text-[var(--qb-parchment)] transition-colors"
             >
-              <i className="fas fa-envelope"></i>
-              <span className="sr-only">Email</span>
+              Email
             </a>
           </div>
         </div>
 
-        <div className="mt-8 pt-8 border-t border-white/20 text-center">
-          <p>
-            &copy; {currentYear} {data.name}. All rights reserved.
+        <div className="mt-10 pt-6 border-t border-[var(--qb-line)] text-center">
+          <p className="qb-label">
+            © {currentYear} {data.name}
           </p>
         </div>
       </div>

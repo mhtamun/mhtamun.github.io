@@ -101,6 +101,22 @@ export default function PrintView() {
           >
             {portfolioData.summary.contactInfo.portfolio}
           </a>
+          <a
+            href={portfolioData.summary.contactInfo.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: "#2563eb", textDecoration: "none" }}
+          >
+            {portfolioData.summary.contactInfo.github}
+          </a>
+          <a
+            href={portfolioData.summary.contactInfo.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ color: "#2563eb", textDecoration: "none" }}
+          >
+            {portfolioData.summary.contactInfo.linkedin}
+          </a>
         </div>
       </div>
 
@@ -271,7 +287,7 @@ export default function PrintView() {
         </div>
       </div>
 
-      {/* Projects (Other Projects only) */}
+      {/* Projects outside employer experience nesting */}
       <div style={{ marginBottom: "10px" }}>
         <h2
           style={{
@@ -287,10 +303,18 @@ export default function PrintView() {
         </h2>
         <div>
           {portfolioData.projects.items
-            .filter((project) => project.company === "Other Projects")
+            .filter(
+              (project) =>
+                project.company === "Other Projects" || project.company === "TU Delft, Netherlands"
+            )
             .map((project, index) => (
               <div key={index} style={{ marginBottom: "2px", pageBreakInside: "avoid" }}>
                 <span style={{ fontWeight: 700, fontSize: "10pt" }}>{project.title}</span>
+                {project.company === "TU Delft, Netherlands" && (
+                  <span style={{ color: "#4b5563", fontSize: "9.5pt" }}>
+                    {` (${project.company})`}
+                  </span>
+                )}
                 <span style={{ color: "#374151", fontSize: "9.5pt" }}>
                   {project.description ? `: ${project.description}` : ""}
                 </span>

@@ -1,9 +1,19 @@
 import { portfolioData } from "@/data/portfolio-data";
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Cormorant_Garamond, Source_Sans_3 } from "next/font/google";
 import "../styles/globals.css";
 
-const inter = Inter({ subsets: ["latin"] });
+const display = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-display",
+});
+
+const ui = Source_Sans_3({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-ui",
+});
 
 // Extract all skills for SEO keywords
 const allSkills = portfolioData.skills.categories.flatMap((cat) => [
@@ -46,8 +56,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#0891b2" },
-    { media: "(prefers-color-scheme: dark)", color: "#0891b2" },
+    { media: "(prefers-color-scheme: light)", color: "#0b1a12" },
+    { media: "(prefers-color-scheme: dark)", color: "#0b1a12" },
   ],
 };
 
@@ -56,7 +66,7 @@ export const metadata: Metadata = {
     default: `${portfolioData.hero.name} - ${portfolioData.hero.title}`,
     template: `%s | ${portfolioData.hero.name}`,
   },
-  description: portfolioData.summary.text,
+  description: portfolioData.summary.textSmall,
   authors: [
     {
       name: portfolioData.hero.name,
@@ -80,7 +90,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "profile",
     title: `${portfolioData.hero.name} - ${portfolioData.hero.title}`,
-    description: portfolioData.summary.text,
+    description: portfolioData.summary.textSmall,
     url: portfolioData.summary.contactInfo.portfolio,
     siteName: `${portfolioData.hero.name} Portfolio`,
     locale: "en_US",
@@ -104,7 +114,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `${portfolioData.hero.name} - ${portfolioData.hero.title}`,
-    description: portfolioData.summary.text,
+    description: portfolioData.summary.textSmall,
     creator: "@mhtamun",
     images: ["/assets/images/profile.png"],
   },
@@ -155,7 +165,7 @@ export default function RootLayout({
               "@type": "Person",
               name: portfolioData.hero.name,
               jobTitle: portfolioData.hero.title,
-              description: portfolioData.summary.text,
+              description: portfolioData.summary.textSmall,
               url: portfolioData.summary.contactInfo.portfolio,
               sameAs: [
                 portfolioData.summary.contactInfo.linkedin,
@@ -224,7 +234,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "ProfessionalService",
               name: `${portfolioData.hero.name} - Software Engineering Services`,
-              description: portfolioData.summary.text,
+              description: portfolioData.summary.textSmall,
               provider: {
                 "@type": "Person",
                 name: portfolioData.hero.name,
@@ -247,7 +257,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className={inter.className}>{children}</body>
+      <body className={`${display.variable} ${ui.variable} font-ui antialiased`}>{children}</body>
     </html>
   );
 }

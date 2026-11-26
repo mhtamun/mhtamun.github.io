@@ -30,64 +30,51 @@ interface ProjectsProps {
 
 const Projects = ({ data }: ProjectsProps) => {
   return (
-    <section id="projects" className="py-20 px-4">
+    <section id="projects" className="py-20 md:py-28 px-4 md:px-6 border-t border-[var(--qb-line)]">
       <div className="container mx-auto">
-        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
-          <span className="gradient-text">Featured Projects</span>
-        </h2>
+        <p className="qb-label mb-3 text-center">Selected work</p>
+        <h2 className="qb-section-title text-center mb-14">Featured Projects</h2>
 
-        {/* Projects Grid */}
         <div
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch"
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 items-stretch"
           id="projects-grid"
         >
           {data.items.map((project, index) => {
             const CardContent = (
-              <div className="project-card animate-on-scroll bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 border border-gray-100 h-full flex flex-col">
-                <div className="p-6 flex flex-col flex-1 min-h-[340px]">
-                  <div className="flex items-center mb-4">
-                    <div className="w-12 h-12 rounded-full bg-gradient-to-br from-cyan-400 to-teal-500 flex items-center justify-center mr-4">
-                      <i className={`fas ${project.icon} text-white text-xl`}></i>
-                    </div>
-                    <div>
-                      <h3 className="text-xl font-semibold text-gray-800">{project.title}</h3>
-                      <p className="text-sm text-gray-600">{project.company}</p>
-                    </div>
+              <div className="project-card animate-on-scroll h-full flex flex-col p-6">
+                <div className="flex items-start justify-between gap-3 mb-4">
+                  <div>
+                    <h3 className="font-display text-xl text-[var(--qb-parchment)] mb-1">
+                      {project.title}
+                    </h3>
+                    <p className="qb-label !normal-case tracking-normal">{project.company}</p>
                   </div>
-                  <div className="mb-4">
-                    <p className="text-sm text-gray-500">
-                      {project.timeline.start} - {project.timeline.end}
-                    </p>
-                  </div>
-                  <p className="text-gray-600 text-sm mb-4 flex-1 overflow-auto">
-                    {project.description}
-                  </p>
-                  <div className="flex flex-wrap gap-2 mb-4">
-                    {project.tags.map((tag, idx) => (
-                      <span
-                        key={idx}
-                        className="text-xs bg-cyan-50 text-cyan-700 px-2 py-1 rounded-full border border-cyan-100"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                  {project.url && (
-                    <span className="mt-auto pt-2 block">
-                      Visit Project <i className="fas fa-external-link-alt ml-1"></i>
-                    </span>
-                  )}
+                  <i className={`fas ${project.icon} text-[var(--qb-muted)] text-sm mt-1`}></i>
                 </div>
+                <p className="qb-label mb-3">
+                  {project.timeline.start} — {project.timeline.end}
+                </p>
+                <p className="font-ui text-sm text-[var(--qb-muted)] leading-relaxed mb-5 flex-1">
+                  {project.description}
+                </p>
+                <p className="font-ui text-xs text-[var(--qb-muted)]/70 leading-relaxed mb-4">
+                  {project.tags.join(" · ")}
+                </p>
+                {project.url && (
+                  <span className="font-ui text-sm text-[var(--qb-parchment)] mt-auto inline-flex items-center gap-2">
+                    Visit project <i className="fas fa-arrow-right text-[0.65rem]"></i>
+                  </span>
+                )}
               </div>
             );
+
             return project.url ? (
               <Link
                 key={index}
                 href={project.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block cursor-pointer h-full"
-                tabIndex={0}
+                className="block h-full"
                 aria-label={`Visit project: ${project.title}`}
               >
                 {CardContent}

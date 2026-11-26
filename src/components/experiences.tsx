@@ -19,6 +19,35 @@ interface ExperienceProps {
   data: ExperienceData;
 }
 
+const ExperienceEntry = ({ item }: { item: ExperienceItem }) => (
+  <div className="timeline-item animate-on-scroll">
+    <h3 className="font-display text-2xl text-[var(--qb-parchment)] mb-2">{item.company}</h3>
+    <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mb-4">
+      <span className="font-ui text-sm text-[var(--qb-parchment)]/85">{item.title}</span>
+      <span className="text-[var(--qb-line)]">|</span>
+      <span className="qb-label !normal-case tracking-normal">{item.period}</span>
+    </div>
+    {item.description && (
+      <ul className="space-y-2 font-ui text-[var(--qb-muted)] text-sm leading-relaxed mb-2">
+        {item.description.map((desc, idx) => (
+          <li key={idx} className="pl-3 border-l border-[var(--qb-line)]">
+            {desc}
+          </li>
+        ))}
+      </ul>
+    )}
+    {item.responsibilities && (
+      <ul className="space-y-2 font-ui text-[var(--qb-muted)] text-sm leading-relaxed">
+        {item.responsibilities.map((responsibility, idx) => (
+          <li key={idx} className="pl-3 border-l border-[var(--qb-line)]">
+            {responsibility}
+          </li>
+        ))}
+      </ul>
+    )}
+  </div>
+);
+
 const Experience = ({ data }: ExperienceProps) => {
   const [showHidden, setShowHidden] = useState(false);
 
@@ -26,99 +55,33 @@ const Experience = ({ data }: ExperienceProps) => {
   const hiddenItems = data.items.filter((item) => item.isHidden);
 
   return (
-    <section id="experiences" className="py-20 px-4 bg-gradient-to-b from-white to-cyan-50">
+    <section
+      id="experiences"
+      className="py-20 md:py-28 px-4 md:px-6 border-t border-[var(--qb-line)]"
+    >
       <div className="container mx-auto">
-        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
-          <span className="gradient-text">Professional Experience</span>
-        </h2>
-        <div className="max-w-4xl mx-auto">
-          {/* Visible Experience Items */}
+        <p className="qb-label mb-3 text-center">Career</p>
+        <h2 className="qb-section-title text-center mb-14">Professional Experience</h2>
+        <div className="max-w-3xl mx-auto">
           {visibleItems.map((item, index) => (
-            <div key={index} className="timeline-item animate-on-scroll">
-              <div className="card p-6">
-                <h3 className="text-xl font-semibold text-gray-800">{item.title}</h3>
-                <div className="flex flex-wrap items-center gap-2 mb-4">
-                  <span className="text-cyan-600 font-medium">{item.company}</span>
-                  <span className="text-gray-400">|</span>
-                  <span className="text-gray-500 flex items-center">
-                    <i className="far fa-calendar-alt mr-1 text-cyan-500"></i>
-                    {item.period}
-                  </span>
-                </div>
-                {item.description && (
-                  <ul className="space-y-2 text-gray-600 mb-2">
-                    {item.description.map((desc, idx) => (
-                      <li key={idx} className="flex items-start">
-                        <i className="fas fa-check-circle text-cyan-500 mt-1 mr-2"></i>
-                        <span>{desc}</span>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-                {item.responsibilities && (
-                  <ul className="space-y-2 text-gray-600">
-                    {item.responsibilities.map((responsibility, idx) => (
-                      <li key={idx} className="flex items-start">
-                        <i className="fas fa-check-circle text-cyan-500 mt-1 mr-2"></i>
-                        <span>{responsibility}</span>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
-            </div>
+            <ExperienceEntry key={index} item={item} />
           ))}
 
-          {/* Hidden Experience Items */}
           {hiddenItems.length > 0 && (
             <div id="hidden-experience" className={`hidden-content ${showHidden ? "show" : ""}`}>
               {hiddenItems.map((item, index) => (
-                <div key={index} className="timeline-item animate-on-scroll">
-                  <div className="card p-6">
-                    <h3 className="text-xl font-semibold text-gray-800">{item.title}</h3>
-                    <div className="flex flex-wrap items-center gap-2 mb-4">
-                      <span className="text-cyan-600 font-medium">{item.company}</span>
-                      <span className="text-gray-400">|</span>
-                      <span className="text-gray-500 flex items-center">
-                        <i className="far fa-calendar-alt mr-1 text-cyan-500"></i>
-                        {item.period}
-                      </span>
-                    </div>
-                    {item.description && (
-                      <ul className="space-y-2 text-gray-600 mb-2">
-                        {item.description.map((desc, idx) => (
-                          <li key={idx} className="flex items-start">
-                            <i className="fas fa-check-circle text-cyan-500 mt-1 mr-2"></i>
-                            <span>{desc}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-                    {item.responsibilities && (
-                      <ul className="space-y-2 text-gray-600">
-                        {item.responsibilities.map((responsibility, idx) => (
-                          <li key={idx} className="flex items-start">
-                            <i className="fas fa-check-circle text-cyan-500 mt-1 mr-2"></i>
-                            <span>{responsibility}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-                  </div>
-                </div>
+                <ExperienceEntry key={index} item={item} />
               ))}
             </div>
           )}
 
-          {/* View More Experience Button */}
           {hiddenItems.length > 0 && (
-            <div className="mt-8 text-center">
+            <div className="mt-10 text-center">
               <button
                 onClick={() => setShowHidden(!showHidden)}
-                className="px-6 py-3 bg-white text-cyan-700 border border-cyan-200 rounded-full font-medium hover:shadow-lg hover:bg-cyan-50 transition-all duration-300 flex items-center mx-auto"
+                className="font-ui text-sm px-5 py-3 border border-[rgba(244,241,234,0.3)] text-[var(--qb-parchment)] hover:border-[rgba(244,241,234,0.65)] transition-colors"
               >
-                <i className={`fas ${showHidden ? "fa-minus-circle" : "fa-plus-circle"} mr-2`}></i>
-                <span>{showHidden ? "Show Less" : "View More Experience"}</span>
+                {showHidden ? "Show less" : "View more experience"}
               </button>
             </div>
           )}
