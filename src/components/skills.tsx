@@ -23,14 +23,14 @@ const Skills = ({ data }: SkillsProps) => {
             const otherSkills = category.otherSkills?.map((s) => s.name) || [];
             return (
               <div key={index} className="animate-on-scroll border-t border-[var(--qb-line)] pt-5">
-                <h3 className="font-display text-xl text-[var(--qb-parchment)] mb-3">
+                <h3 className="font-display font-semibold text-xl text-[var(--qb-parchment)] mb-3">
                   {category.title}
                 </h3>
-                <p className="font-ui text-sm text-[var(--qb-muted)] leading-relaxed">
+                <p className="font-ui text-base text-[var(--qb-body)] leading-relaxed">
                   {mainSkills.join(", ")}
                 </p>
                 {otherSkills.length > 0 && (
-                  <p className="font-ui text-xs text-[var(--qb-muted)]/70 mt-2 leading-relaxed">
+                  <p className="font-ui text-sm text-[var(--qb-muted)] mt-2 leading-relaxed">
                     Also {otherSkills.join(", ")}
                   </p>
                 )}

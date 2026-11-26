@@ -48,7 +48,7 @@ const Summary = ({ data }: SummaryProps) => {
           {data.textBig.split(/\n\n+/).map((para, index) => (
             <p
               key={index}
-              className="font-ui text-[var(--qb-muted)] leading-relaxed text-lg md:text-xl text-center"
+              className="font-ui text-[var(--qb-body)] leading-relaxed text-lg md:text-xl text-center"
             >
               {para}
             </p>

@@ -25,7 +25,15 @@ export default function Home() {
         <ScrollProgress />
         <div className="parallax-layer parallax-front">
           <Navbar navItems={portfolioData.navItems} />
-          <Hero data={portfolioData.hero} />
+          <Hero
+            data={{
+              ...portfolioData.hero,
+              socialLinks: {
+                github: portfolioData.summary.contactInfo.github,
+                linkedin: portfolioData.summary.contactInfo.linkedin,
+              },
+            }}
+          />
           <Summary data={portfolioData.summary} />
           <Experience data={portfolioData.experiences} />
           <Skills data={portfolioData.skills} />

@@ -8,6 +8,7 @@
     --qb-ink-elevated: #132218;
     --qb-parchment: #f4f1ea;
     --qb-muted: rgba(244, 241, 234, 0.65);
+    --qb-body: rgba(244, 241, 234, 0.9);
     --qb-line: rgba(244, 241, 234, 0.12);
     --qb-burgundy: #6b1f2a;
     --qb-burgundy-hover: #821f2d;
@@ -73,7 +74,7 @@ body {
 .qb-section-title {
   font-family: var(--font-display), Georgia, serif;
   font-size: clamp(2rem, 4vw, 2.75rem);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--qb-parchment);
   line-height: 1.1;

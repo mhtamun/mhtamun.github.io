@@ -20,7 +20,9 @@ const Footer = ({ data }: FooterProps) => {
       <div className="container mx-auto">
         <div className="flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="text-center md:text-left">
-            <h2 className="font-display text-2xl text-[var(--qb-parchment)] mb-1">{data.name}</h2>
+            <h2 className="font-display font-semibold text-2xl text-[var(--qb-parchment)] mb-1">
+              {data.name}
+            </h2>
             <p className="qb-label">{data.title}</p>
           </div>
 

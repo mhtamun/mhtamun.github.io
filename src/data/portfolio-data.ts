@@ -10,7 +10,7 @@ export const portfolioData = {
 
   hero: {
     name: "Maruf Hossain",
-    title: "Business logic in. Production out. | Forward Deployed Engineer",
+    title: "Forward Deployed Engineer | Senior Software Engineer L-3",
     description:
       "I take messy work from any field, figure out the business logic, and ship it to production. Cursor and Claude are how I move fast day to day.",
     ctaButtons: {
@@ -768,7 +768,7 @@ export const portfolioData = {
   // reference
   footer: {
     name: "Maruf Hossain",
-    title: "Forward Deployed Engineer, Senior Software Engineer",
+    title: "Forward Deployed Engineer | Senior Software Engineer L-3",
     social: {
       linkedin: "mhtamun",
       github: "mhtamun",

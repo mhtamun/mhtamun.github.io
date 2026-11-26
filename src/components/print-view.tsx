@@ -3,8 +3,7 @@ import { portfolioData } from "@/data/portfolio-data";
 export default function PrintView() {
   function formatPeriod(period: string) {
     if (!period) return "";
-    const regex =
-      /([A-Za-z]+)?\s?(\d{4})\s?(?:[–-]|to)\s?([A-Za-z]+)?\s?(\d{4}|Present)/;
+    const regex = /([A-Za-z]+)?\s?(\d{4})\s?(?:[–-]|to)\s?([A-Za-z]+)?\s?(\d{4}|Present)/;
     const match = period.match(regex);
     if (match) {
       const startMonth = match[1] ? match[1].slice(0, 3) : "";
@@ -100,22 +99,6 @@ export default function PrintView() {
           >
             {portfolioData.summary.contactInfo.portfolio}
           </a>
-          <a
-            href={portfolioData.summary.contactInfo.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ color: "#2563eb", textDecoration: "none" }}
-          >
-            {portfolioData.summary.contactInfo.github}
-          </a>
-          <a
-            href={portfolioData.summary.contactInfo.linkedin}
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ color: "#2563eb", textDecoration: "none" }}
-          >
-            {portfolioData.summary.contactInfo.linkedin}
-          </a>
         </div>
       </div>
 
@@ -134,7 +117,12 @@ export default function PrintView() {
           Summary
         </h2>
         <p style={{ color: "#374151", lineHeight: 1.4, fontSize: "10.5pt" }}>
-          {portfolioData.summary.textSmall}
+          Forward Deployed Engineer and Senior Software Engineer with about 12 years shipping
+          production software. Takes messy field problems, learns the business logic, and gets
+          systems into production, alone when needed or as the person owning the technical side.
+          Path from Android and Java into SaaS, ecommerce, and government platforms, including USAID
+          funded registration and civil registration watched by UNICEF and funded by ADB. Day to day
+          stack includes React, Next.js, Nest.js, plus Cursor, Claude, and LLM agents.
         </p>
       </div>
 
@@ -152,103 +140,103 @@ export default function PrintView() {
         >
           Experience
         </h2>
-        {portfolioData.experiences.items.map((exp, index) => (
-          <div key={index} style={{ marginBottom: "8px", pageBreakInside: "avoid" }}>
-            <div
-              style={{
-                display: "flex",
-                justifyContent: "space-between",
-                alignItems: "flex-start",
-                marginBottom: "2px",
-              }}
-            >
-              <div>
-                <h3 style={{ fontSize: "10.5pt", fontWeight: 700, margin: 0 }}>{exp.title}</h3>
-                <div style={{ color: "#4b5563", fontWeight: 500, fontSize: "10pt" }}>
-                  {exp.company}
-                </div>
-              </div>
-              <div style={{ color: "#4b5563", fontWeight: 500, fontSize: "10pt" }}>
-                {formatPeriod(exp.period)}
-              </div>
-            </div>
-            {exp.description && Array.isArray(exp.description) && (
-              <ul
+        {portfolioData.experiences.items
+          .filter((exp) => exp.company !== "Mindnetik" && exp.company !== "TakeNow")
+          .map((exp, index) => (
+            <div key={index} style={{ marginBottom: "8px", pageBreakInside: "avoid" }}>
+              <div
                 style={{
-                  marginLeft: "1.1em",
-                  marginTop: 0,
-                  marginBottom: 0,
-                  paddingLeft: 0,
-                  listStyleType: "disc",
+                  display: "flex",
+                  justifyContent: "space-between",
+                  alignItems: "flex-start",
+                  marginBottom: "2px",
                 }}
               >
-                {exp.description.map((desc, idx) => (
-                  <li
-                    key={idx}
-                    style={{
-                      marginBottom: "0.15em",
-                      color: "#374151",
-                      fontSize: "10pt",
-                      lineHeight: "1.4",
-                    }}
-                  >
-                    {desc}
-                  </li>
-                ))}
-                {(exp.company === "Dynamic Solution Innovators Ltd." ||
-                  exp.company === "Ahsan Technologies Ltd." ||
-                  exp.company === "Vivasoft Limited" ||
-                  exp.company === "TakeNow") && (
-                  <li
-                    key={"projects"}
-                    style={{
-                      marginBottom: "0.15em",
-                      color: "#374151",
-                      fontSize: "10pt",
-                      lineHeight: "1.4",
-                    }}
-                  >
-                    {"Projects"}
-                  </li>
-                )}
-                {/* Related projects as sub-bullets */}
-                {(() => {
-                  const relatedProjects = portfolioData.projects.items.filter(
-                    (project) =>
-                      project.company === exp.company &&
-                      (exp.company === "Dynamic Solution Innovators Ltd." ||
-                        exp.company === "Ahsan Technologies Ltd." ||
-                        exp.company === "Vivasoft Limited" ||
-                        exp.company === "TakeNow")
-                  );
-                  if (relatedProjects.length > 0) {
-                    return relatedProjects.slice(0, 4).map((p, pidx) => (
-                      <li
-                        key={"proj-" + pidx}
-                        style={{
-                          marginBottom: "0.15em",
-                          fontSize: "8pt",
-                          lineHeight: "1.4",
-                          listStyleType: "circle",
-                          marginLeft: "1.2em",
-                        }}
-                      >
-                        <span style={{ fontWeight: 600 }}>{p.title}</span>
-                        {p.description ? `: ${p.description}` : ""}
-                        {p.tags && p.tags.length > 0 && (
-                          <span style={{ color: "#374151", fontSize: "8pt" }}>
-                            {` [${p.tags.join(", ")}]`}
-                          </span>
-                        )}
-                      </li>
-                    ));
-                  }
-                  return null;
-                })()}
-              </ul>
-            )}
-          </div>
-        ))}
+                <div>
+                  <h3 style={{ fontSize: "10.5pt", fontWeight: 700, margin: 0 }}>{exp.title}</h3>
+                  <div style={{ color: "#4b5563", fontWeight: 500, fontSize: "10pt" }}>
+                    {exp.company}
+                  </div>
+                </div>
+                <div style={{ color: "#4b5563", fontWeight: 500, fontSize: "10pt" }}>
+                  {formatPeriod(exp.period)}
+                </div>
+              </div>
+              {exp.description && Array.isArray(exp.description) && (
+                <ul
+                  style={{
+                    marginLeft: "1.1em",
+                    marginTop: 0,
+                    marginBottom: 0,
+                    paddingLeft: 0,
+                    listStyleType: "disc",
+                  }}
+                >
+                  {exp.description.map((desc, idx) => (
+                    <li
+                      key={idx}
+                      style={{
+                        marginBottom: "0.15em",
+                        color: "#374151",
+                        fontSize: "10pt",
+                        lineHeight: "1.4",
+                      }}
+                    >
+                      {desc}
+                    </li>
+                  ))}
+                  {(exp.company === "Dynamic Solution Innovators Ltd." ||
+                    exp.company === "Ahsan Technologies Ltd." ||
+                    exp.company === "Vivasoft Limited") && (
+                    <li
+                      key={"projects"}
+                      style={{
+                        marginBottom: "0.15em",
+                        color: "#374151",
+                        fontSize: "10pt",
+                        lineHeight: "1.4",
+                      }}
+                    >
+                      {"Projects"}
+                    </li>
+                  )}
+                  {/* Related projects as sub-bullets */}
+                  {(() => {
+                    const relatedProjects = portfolioData.projects.items.filter(
+                      (project) =>
+                        project.company === exp.company &&
+                        (exp.company === "Dynamic Solution Innovators Ltd." ||
+                          exp.company === "Ahsan Technologies Ltd." ||
+                          exp.company === "Vivasoft Limited")
+                    );
+                    if (relatedProjects.length > 0) {
+                      return relatedProjects.slice(0, 4).map((p, pidx) => (
+                        <li
+                          key={"proj-" + pidx}
+                          style={{
+                            marginBottom: "0.15em",
+                            fontSize: "8pt",
+                            lineHeight: "1.4",
+                            listStyleType: "circle",
+                            marginLeft: "1.2em",
+                          }}
+                        >
+                          <span style={{ fontWeight: 600 }}>{p.title}</span>
+                          {p.description ? `: ${p.description}` : ""}
+                          {p.tags && p.tags.length > 0 && (
+                            <span style={{ color: "#374151", fontSize: "8pt" }}>
+                              {` [${p.tags.join(", ")}]`}
+                            </span>
+                          )}
+                        </li>
+                      ));
+                    }
+                    return null;
+                  })()}
+                </ul>
+              )}
+            </div>
+          ))}
       </div>
 
       {/* Skills */}

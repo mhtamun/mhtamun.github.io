@@ -31,10 +31,10 @@ const Education = ({ data }: EducationProps) => {
             >
               <i className={`fas ${item.icon} text-[var(--qb-muted)] mt-1 text-sm`}></i>
               <div>
-                <h3 className="font-display text-2xl text-[var(--qb-parchment)] mb-1">
+                <h3 className="font-display font-semibold text-2xl text-[var(--qb-parchment)] mb-1">
                   {item.degree}
                 </h3>
-                <p className="font-ui text-sm text-[var(--qb-muted)] mb-1">{item.institution}</p>
+                <p className="font-ui text-base text-[var(--qb-body)] mb-1">{item.institution}</p>
                 <p className="qb-label">{item.period}</p>
               </div>
             </div>

@@ -21,14 +21,16 @@ interface ExperienceProps {
 
 const ExperienceEntry = ({ item }: { item: ExperienceItem }) => (
   <div className="timeline-item animate-on-scroll">
-    <h3 className="font-display text-2xl text-[var(--qb-parchment)] mb-2">{item.company}</h3>
+    <h3 className="font-display font-semibold text-2xl text-[var(--qb-parchment)] mb-2">
+      {item.company}
+    </h3>
     <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mb-4">
-      <span className="font-ui text-sm text-[var(--qb-parchment)]/85">{item.title}</span>
+      <span className="font-ui text-base text-[var(--qb-parchment)]/85">{item.title}</span>
       <span className="text-[var(--qb-line)]">|</span>
       <span className="qb-label !normal-case tracking-normal">{item.period}</span>
     </div>
     {item.description && (
-      <ul className="space-y-2 font-ui text-[var(--qb-muted)] text-sm leading-relaxed mb-2">
+      <ul className="space-y-2 font-ui text-[var(--qb-body)] text-base leading-relaxed mb-2">
         {item.description.map((desc, idx) => (
           <li key={idx} className="pl-3 border-l border-[var(--qb-line)]">
             {desc}
@@ -37,7 +39,7 @@ const ExperienceEntry = ({ item }: { item: ExperienceItem }) => (
       </ul>
     )}
     {item.responsibilities && (
-      <ul className="space-y-2 font-ui text-[var(--qb-muted)] text-sm leading-relaxed">
+      <ul className="space-y-2 font-ui text-[var(--qb-body)] text-base leading-relaxed">
         {item.responsibilities.map((responsibility, idx) => (
           <li key={idx} className="pl-3 border-l border-[var(--qb-line)]">
             {responsibility}

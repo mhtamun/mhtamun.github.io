@@ -44,7 +44,7 @@ const Projects = ({ data }: ProjectsProps) => {
               <div className="project-card animate-on-scroll h-full flex flex-col p-6">
                 <div className="flex items-start justify-between gap-3 mb-4">
                   <div>
-                    <h3 className="font-display text-xl text-[var(--qb-parchment)] mb-1">
+                    <h3 className="font-display font-semibold text-xl text-[var(--qb-parchment)] mb-1">
                       {project.title}
                     </h3>
                     <p className="qb-label !normal-case tracking-normal">{project.company}</p>
@@ -54,10 +54,10 @@ const Projects = ({ data }: ProjectsProps) => {
                 <p className="qb-label mb-3">
                   {project.timeline.start} to {project.timeline.end}
                 </p>
-                <p className="font-ui text-sm text-[var(--qb-muted)] leading-relaxed mb-5 flex-1">
+                <p className="font-ui text-base text-[var(--qb-body)] leading-relaxed mb-5 flex-1">
                   {project.description}
                 </p>
-                <p className="font-ui text-xs text-[var(--qb-muted)]/70 leading-relaxed mb-4">
+                <p className="font-ui text-sm text-[var(--qb-muted)] leading-relaxed mb-4">
                   {project.tags.join(", ")}
                 </p>
                 {project.url && (
