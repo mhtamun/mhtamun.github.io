@@ -18,7 +18,7 @@ const ui = Source_Sans_3({
 // Extract all skills for SEO keywords
 const allSkills = portfolioData.skills.categories.flatMap((cat) => [
   ...cat.mainSkills.map((s) => s.name),
-  ...cat.otherSkills.flatMap((os) => os.skills),
+  ...cat.otherSkills.map((os) => os.name),
 ]);
 
 // Extract all technologies from projects
@@ -28,7 +28,13 @@ const allTechnologies = portfolioData.projects.items.flatMap((project) => projec
 const uniqueKeywords = Array.from(
   new Set([
     "Maruf Hossain",
+    "Forward Deployed Engineer",
+    "FDE",
     "Senior Software Engineer",
+    "SaaS",
+    "ERP",
+    "Mindnetik",
+    "TakeNow",
     "Full Stack Developer",
     "Software Engineer",
     "React Developer",

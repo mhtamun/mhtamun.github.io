@@ -20,7 +20,7 @@ const Education = ({ data }: EducationProps) => {
       className="py-20 md:py-28 px-4 md:px-6 border-t border-[var(--qb-line)]"
     >
       <div className="container mx-auto">
-        <p className="qb-label mb-3 text-center">Background</p>
+        <p className="qb-label mb-3 text-center">School</p>
         <h2 className="qb-section-title text-center mb-14">Education</h2>
 
         <div className="max-w-3xl mx-auto space-y-8">

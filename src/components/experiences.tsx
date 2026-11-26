@@ -60,8 +60,8 @@ const Experience = ({ data }: ExperienceProps) => {
       className="py-20 md:py-28 px-4 md:px-6 border-t border-[var(--qb-line)]"
     >
       <div className="container mx-auto">
-        <p className="qb-label mb-3 text-center">Career</p>
-        <h2 className="qb-section-title text-center mb-14">Professional Experience</h2>
+        <p className="qb-label mb-3 text-center">Work</p>
+        <h2 className="qb-section-title text-center mb-14">Experience</h2>
         <div className="max-w-3xl mx-auto">
           {visibleItems.map((item, index) => (
             <ExperienceEntry key={index} item={item} />
@@ -81,7 +81,7 @@ const Experience = ({ data }: ExperienceProps) => {
                 onClick={() => setShowHidden(!showHidden)}
                 className="font-ui text-sm px-5 py-3 border border-[rgba(244,241,234,0.3)] text-[var(--qb-parchment)] hover:border-[rgba(244,241,234,0.65)] transition-colors"
               >
-                {showHidden ? "Show less" : "View more experience"}
+                {showHidden ? "Show less" : "More experience"}
               </button>
             </div>
           )}

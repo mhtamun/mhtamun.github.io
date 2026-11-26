@@ -10,17 +10,17 @@ export const portfolioData = {
 
   hero: {
     name: "Maruf Hossain",
-    title: "Senior Software Engineer",
+    title: "Business logic in. Production out. | Forward Deployed Engineer",
     description:
-      "Senior Software Engineer passionate about designing scalable frontend focused fullstack systems and leading cross-functional teams. Seeking impactful roles in SaaS or product-based companies.",
+      "I take messy work from any field, figure out the business logic, and ship it to production. Cursor and Claude are how I move fast day to day.",
     ctaButtons: {
       primary: {
-        text: "View Experiences",
+        text: "See experience",
         href: "#experiences",
         icon: "fa-briefcase",
       },
       secondary: {
-        text: "See Projects",
+        text: "See projects",
         href: "#projects",
         icon: "fa-project-diagram",
       },
@@ -29,9 +29,9 @@ export const portfolioData = {
 
   summary: {
     textBig:
-      "As a Senior Software Engineer with over nine years of experience, I specialize in building scalable, frontend focused full-stack web applications using JavaScript and TypeScript. My expertise is centered around the React and Node.js ecosystems, where I use frameworks like Next.js and Nest.js to create robust, user-first solutions with a focus on clean, performant code. Throughout my career, I've led development on enterprise SaaS platforms, e-commerce systems, and mission-critical government applications. I have a strong background in designing both microservice and microfrontend architectures, which has been key to improving team velocity and system scalability. I enjoy collaborating closely with product teams, mentoring fellow engineers, and championing modern development practices like CI/CD and test-driven development.",
+      "I work like a Forward Deployed Engineer. Someone brings a messy problem from their field, I learn the business logic, I build the thing, and I get it into production. Sometimes alone. Sometimes as the person owning the technical side.\n\nAbout 12 years now. The early years were Android and Java on the phone. As the work got wider I grew into web and larger products, SaaS, ecommerce, government platforms, including USAID funded registration and civil registration watched by UNICEF and funded by ADB. Along the way Java Spring Boot fullstack stayed in the toolbox for the heavy server jobs. From 2019 Node.js opened the door to a lot of the web stack I use now, React, Next.js, Nest.js. At Mindnetik I am Founder and CTO. Our teams ship products like MindERP, and I lead the technical side with the business team. At TakeNow I am Partner and CTO and I did build the store, Next.js on cPanel with a small back office. And yeah, Cursor, Claude, prompts, agents, LLMs, local LLM gateways, that is just how I work now.",
     textSmall:
-      "Senior Software Engineer with nine years of experience building scalable web applications using JavaScript and TypeScript. Skilled in React, Node.js, Next.js, and Nest.js, with a track record of leading projects across SaaS, e-commerce, and government platforms. Strong background in microservices, microfrontends, and modern practices like CI/CD and testing, with experience mentoring teams and working closely with product managers.",
+      "Forward Deployed Engineer and Senior Software Engineer. About 12 years, from Android and Java into web and larger systems. Founder and CTO at Mindnetik. Partner and CTO at TakeNow. Cursor, Claude, agents, and LLMs are how I move day to day.",
     contactInfo: {
       location: "Dhaka, Bangladesh",
       email: "mhtamun@gmail.com",
@@ -47,61 +47,81 @@ export const portfolioData = {
       {
         title: "Senior Software Engineer L-III",
         company: "Vivasoft Limited",
-        period: "March 2024 – Present",
+        period: "March 2024 to Present",
         description: [
-          "Led the frontend architecture of the PiHr SaaS platform using React, microfrontends, and C# integration, resulting in a 40% improvement in development speed.",
-          "Currently developing scalable UI components for the Eniro project in a monorepo setup (Turborepo, Next.js, Tailwind).",
-          "Focused on system maintainability and frontend performance.",
+          "I handle frontend architecture for PiHr, an HR SaaS product, with React, micro frontends, and C# on the other side. Delivery got roughly 40% faster after we cleaned that up.",
+          "Right now I am on Eniro, mapping UI in a Turborepo setup with Next.js and Tailwind, working with people on the actual map workflows.",
+          "I keep the frontend maintainable and fast enough for real client use.",
         ],
       },
       {
-        title: "Tech Lead (Part-time Consultant)",
-        company: "Ahsan Technologies Ltd.",
-        period: "December 2020 – Present",
+        title: "Founder and CTO",
+        company: "Mindnetik",
+        period: "November 2026 to Present",
         description: [
-          "Designed system architecture and managed a distributed team using Agile methodologies.",
-          "Mentored junior developers and implemented CI/CD pipelines for client projects using React.js, NestJS, and PostgreSQL.",
-          "Championed adoption of scalable backend patterns and clean code principles.",
+          "I am Founder and CTO at Mindnetik (https://mindnetik.com) in Dhaka. We have development teams and a business team, not a one person shop.",
+          "Our product line includes MindERP, CRM, POS, finance, inventory, HR, and projects, built and delivered by the teams.",
+          "I stay close to client discovery, technical delivery, and where AI or automation actually helps the product.",
+        ],
+      },
+      {
+        title: "Partner and CTO",
+        company: "TakeNow",
+        period: "July 2026 to Present",
+        description: [
+          "I am Partner and CTO at TakeNow Store (https://takenow.store). Cash on delivery ecommerce for Bangladesh.",
+          "I built the Next.js storefront and a small but complete back office, then got the whole thing running on cPanel.",
+          "Requirements to live store, categories, checkout, the basic ops needed to actually sell.",
+        ],
+      },
+      {
+        title: "Consultant Advisor",
+        company: "Ahsan Technologies Ltd.",
+        period: "December 2020 to Present",
+        description: [
+          "I advise remotely on architecture and how to ship client software.",
+          "React.js, NestJS, PostgreSQL, CI/CD when teams ask. I am not the day to day tech lead.",
+          "Part time. Mostly guidance on backend patterns and keeping the code clean.",
         ],
       },
       {
         title: "Senior Software Engineer",
         company: "Dynamic Solution Innovators Ltd.",
-        period: "November 2016 – March 2024",
+        period: "November 2016 to March 2024",
         description: [
-          "Delivered mission-critical applications for enterprise clients.",
-          "Increased codebase stability by introducing TDD and refactoring legacy modules.",
-          "Collaborated closely with product teams on solution architecture and business logic.",
-          "Spearheaded team-wide adoption of Agile best practices.",
+          "Built important apps for enterprise and government clients, from understanding the domain through production.",
+          "Brought in TDD and cleaned up a lot of legacy code so things stopped breaking as often.",
+          "Sat with product people on architecture and business logic.",
+          "Pushed the team toward normal Agile habits that stuck.",
         ],
       },
       {
         title: "Junior Software Engineer",
         company: "Dcastalia Limited",
-        period: "September 2016 – November 2016",
+        period: "September 2016 to November 2016",
         description: [
-          "Built Android applications for an educational platform using MVP architecture.",
-          "Applied TDD and used Dagger, Room, Retrofit, and RxJava to ensure scalable and testable code.",
+          "Built Android apps for an education product using MVP.",
+          "Used TDD with Dagger, Room, Retrofit, and RxJava so the code stayed testable.",
         ],
         isHidden: true,
       },
       {
         title: "Junior Software Engineer",
         company: "AB Software Limited",
-        period: "October 2015 – August 2016",
+        period: "October 2015 to August 2016",
         description: [
-          "Developed a restaurant review mobile app using PHP for the backend and Java for Android.",
-          "Ensured intuitive user experience through iterative UI improvements and bug fixing.",
+          "Made a restaurant review mobile app, PHP on the backend and Java on Android.",
+          "Fixed UI issues and bugs as people used it.",
         ],
         isHidden: true,
       },
       {
         title: "Junior Web Developer (Intern)",
         company: "Aparajito Enabler Limited",
-        period: "November 2014 – January 2016",
+        period: "November 2014 to January 2016",
         description: [
-          "Contributed to client websites with a focus on front-end user experience.",
-          "Worked closely with designers to build responsive, user-friendly UIs.",
+          "Helped on client websites, mostly frontend.",
+          "Worked with designers on layouts that held up on different screens.",
         ],
         isHidden: true,
       },
@@ -110,6 +130,19 @@ export const portfolioData = {
 
   skills: {
     categories: [
+      {
+        title: "AI Engineering and Agent Tooling",
+        mainSkills: [
+          { name: "Cursor" },
+          { name: "Claude as IDE" },
+          { name: "Prompt engineering" },
+          { name: "Agent harnesses" },
+          { name: "LLM agents" },
+          { name: "Local LLM deployment" },
+          { name: "AI gateway patterns" },
+        ],
+        otherSkills: [{ name: "RAG and tool use" }, { name: "Simple eval loops" }],
+      },
       {
         title: "Programming Languages",
         mainSkills: [
@@ -144,7 +177,7 @@ export const portfolioData = {
         ],
       },
       {
-        title: "Backend / Server",
+        title: "Backend and Server",
         mainSkills: [
           { name: "Node.js" },
           { name: "Hapi.js" },
@@ -195,7 +228,7 @@ export const portfolioData = {
         otherSkills: [{ name: "SQLite" }, { name: "MS SQL Server" }],
       },
       {
-        title: "DevOps / Cloud / Deployment",
+        title: "DevOps, Cloud, Deployment",
         mainSkills: [
           { name: "Linux" },
           { name: "Docker" },
@@ -207,7 +240,7 @@ export const portfolioData = {
         otherSkills: [{ name: "Cloudflare" }, { name: "GCP" }],
       },
       {
-        title: "Other Tools / Technologies",
+        title: "Other Tools",
         mainSkills: [
           { name: "Openfire XMPP" },
           { name: "SIP (3CX)" },
@@ -225,10 +258,10 @@ export const portfolioData = {
         ],
       },
       {
-        title: "Architecture / Methodologies",
+        title: "Architecture and Methods",
         mainSkills: [
           { name: "Microservices" },
-          { name: "Microfrontends" },
+          { name: "Micro frontends" },
           { name: "Load Balancing" },
           { name: "Agile" },
           { name: "Scrum" },
@@ -253,9 +286,31 @@ export const portfolioData = {
     ],
     items: [
       {
+        title: "TakeNow Store",
+        description:
+          "I built TakeNow as Partner and CTO. Next.js store, small back office, cash on delivery for Bangladesh, running on cPanel.",
+        category: "fullstack",
+        icon: "fa-store",
+        tags: [
+          "Next.js",
+          "TypeScript",
+          "Ecommerce",
+          "Back Office",
+          "cPanel",
+          "Monolith",
+          "COD",
+        ],
+        timeline: {
+          start: "Jul 2026",
+          end: "Present",
+        },
+        company: "TakeNow",
+        url: "https://takenow.store",
+      },
+      {
         title: "Eniro",
         description:
-          "Built React/Next.js frontend for Eniro, integrating OpenStreetMap and custom mapping with Valhalla and Turf.js for advanced spatial offers.",
+          "React and Next.js frontend for Eniro maps, OpenStreetMap plus Valhalla and Turf.js for spatial offers.",
         category: "frontend",
         icon: "fa-globe",
         tags: [
@@ -280,13 +335,13 @@ export const portfolioData = {
       {
         title: "PiHr",
         description:
-          "Led frontend team for PiHr HR SaaS, architecting microfrontend modules with React, TypeScript, and Vite to boost scalability and team velocity.",
+          "Led the frontend side of PiHr HR SaaS. React, TypeScript, Vite, micro frontends so the team could ship modules faster.",
         category: "frontend",
         icon: "fa-users-cog",
         tags: [
           "React",
           "TypeScript",
-          "Micro-frontend",
+          "Micro frontends",
           "Vite",
           "Tailwind",
           "React Query",
@@ -302,7 +357,7 @@ export const portfolioData = {
       {
         title: "RJSC",
         description:
-          "Developed core modules for a USAID-funded government registration platform using Java Spring Boot, digitalizing business processes for Bangladeshi citizens.",
+          "Core modules for a USAID funded government registration platform in Spring Boot. Helped digitize business processes for people in Bangladesh.",
         category: "fullstack",
         icon: "fa-building",
         tags: [
@@ -327,7 +382,7 @@ export const portfolioData = {
       {
         title: "SSF App",
         description:
-          "Tech lead for secure roster and communication app for Bangladesh SSF, integrating SIP/XMPP for military-grade privacy and reliability.",
+          "Tech lead on a roster and communication app for Bangladesh SSF. SIP and XMPP, privacy mattered a lot here.",
         category: "fullstack",
         icon: "fa-phone",
         tags: [
@@ -350,7 +405,7 @@ export const portfolioData = {
       {
         title: "DROBBOO",
         description:
-          "Led development of a microservices eCommerce platform with Next.js, Hapi.js, and PostgreSQL; managed deployment and built dynamic admin tools.",
+          "Led a microservices ecommerce build with Next.js, Hapi.js, and PostgreSQL. Handled deploy and the admin tools too.",
         category: "fullstack",
         icon: "fa-cogs",
         tags: [
@@ -378,7 +433,7 @@ export const portfolioData = {
       {
         title: "Tapp Water App",
         description:
-          "Android engineer and team lead for rural water-utility apps at TU Delft, enabling mobile monitoring and Laravel backend integration for communities in Bangladesh.",
+          "Android engineer and team lead for rural water apps with TU Delft. Mobile monitoring plus Laravel backend for communities in Bangladesh.",
         category: "mobile",
         icon: "fa-water",
         tags: ["Java", "Android", "PHP", "Laravel", "MVP", "Firebase", "Retrofit"],
@@ -391,7 +446,7 @@ export const portfolioData = {
       {
         title: "bKash Business App",
         description:
-          "Revamped bKash agent app, rewriting legacy code in Java (MVVM) and implementing new UI for improved stability and usability.",
+          "Reworked the bKash agent app in Java with MVVM and a cleaner UI so it stopped feeling so fragile.",
         category: "mobile",
         icon: "fa-mobile-alt",
         tags: ["Java", "Android", "MVVM", "Kotlin", "Coroutines"],
@@ -404,7 +459,7 @@ export const portfolioData = {
       {
         title: "OpenCRVS",
         description:
-          "Built React/TypeScript interfaces for UNDP OpenCRVS, a civil-registration platform monitored by UNICEF and funded by ADB, enabling scalable birth/death registration across multiple countries.",
+          "React and TypeScript UI for UNDP OpenCRVS. Civil registration platform watched by UNICEF and funded by ADB, birth and death registration across countries.",
         category: "fullstack",
         icon: "fa-id-card",
         tags: ["Node.js", "Hapi.js", "React", "PostgreSQL", "GraphQL", "Lerna"],
@@ -417,7 +472,7 @@ export const portfolioData = {
       {
         title: "REAMO",
         description:
-          "Developed real estate management system with Node.js, React, and Android; led both web and mobile app development.",
+          "Real estate management with Node.js, React, and Android. I led both the web and mobile sides.",
         category: "fullstack",
         icon: "fa-home",
         tags: ["React", "Next.js", "Node.js", "Java", "Android"],
@@ -430,7 +485,7 @@ export const portfolioData = {
       {
         title: "Twisker",
         description:
-          "Built document editing service with version control using Node.js, GraphQL, and React, enabling collaborative editing.",
+          "Document editing with version control. Node.js, GraphQL, React. People could edit together.",
         category: "fullstack",
         icon: "fa-file-alt",
         tags: ["Node.js", "GraphQL", "React", "MongoDB"],
@@ -443,7 +498,7 @@ export const portfolioData = {
       {
         title: "Olwel",
         description:
-          "Developed Android and web apps for doctor-patient home visits, using Node.js, Hapi.js, and RethinkDB for real-time data.",
+          "Android and web apps for doctor home visits. Node.js, Hapi.js, RethinkDB for live data.",
         category: "fullstack",
         icon: "fa-user-md",
         tags: ["Java", "Android", "Node.js", "React", "WebSocket"],
@@ -456,7 +511,7 @@ export const portfolioData = {
       {
         title: "Shonchoy",
         description:
-          "Created Android app and PHP backend for personal finance tracking, supporting daily money management.",
+          "Android app and PHP backend for personal finance. Simple daily money tracking.",
         category: "fullstack",
         icon: "fa-wallet",
         tags: ["Java", "Android", "PHP API", "MVP", "Volley", "Firebase", "Retrofit"],
@@ -468,7 +523,7 @@ export const portfolioData = {
       },
       {
         title: "DigiMoney",
-        description: "Developed e-cash Android app in Java for digital payments.",
+        description: "E cash Android app in Java for digital payments.",
         category: "mobile",
         icon: "fa-money-bill-wave",
         tags: ["Java", "Android"],
@@ -481,7 +536,7 @@ export const portfolioData = {
       {
         title: "SocialCam",
         description:
-          "Built Android app for location-based image sharing using Java, Firebase, and Jersey API backend.",
+          "Android app for sharing photos by location. Java, Firebase, Jersey API.",
         category: "mobile",
         icon: "fa-camera",
         tags: [
@@ -503,7 +558,7 @@ export const portfolioData = {
       {
         title: "Instant Location Share",
         description:
-          "Created Android app for sharing current or event locations, leveraging geocoding and Google Maps SDK.",
+          "Android app to share where you are or where an event is. Geocoding and Google Maps SDK.",
         category: "mobile",
         icon: "fa-map-marker-alt",
         tags: [
@@ -525,7 +580,7 @@ export const portfolioData = {
       {
         title: "AUST Routine Automation",
         description:
-          "Automated university routine management with a C# desktop app and MySQL storage.",
+          "C# desktop app and MySQL for university class routines.",
         category: "desktop",
         icon: "fa-calendar-alt",
         tags: ["C#", "MySQL", "Windows Forms"],
@@ -538,7 +593,7 @@ export const portfolioData = {
       {
         title: "Get Menu Card",
         description:
-          "Developed Android app to find restaurant menus and nearby places, using Java and cloud data fetching.",
+          "Android app to find restaurant menus and nearby places. Java, cloud data.",
         category: "mobile",
         icon: "fa-utensils",
         tags: [
@@ -559,7 +614,7 @@ export const portfolioData = {
       {
         title: "Rent Management System",
         description:
-          "Built C# desktop app for managing rents and tenants, with MS SQL Server for local storage.",
+          "C# desktop app for rents and tenants. MS SQL Server locally.",
         category: "desktop",
         icon: "fa-key",
         tags: ["C#", "MS SQL Server", "Windows Forms"],
@@ -572,7 +627,7 @@ export const portfolioData = {
       {
         title: "School Management System",
         description:
-          "Developed C# desktop app to automate school management, using MySQL for local storage.",
+          "C# desktop app for school admin work. MySQL on the machine.",
         category: "desktop",
         icon: "fa-school",
         tags: ["C#", "MySQL", "Windows Forms"],
@@ -585,7 +640,7 @@ export const portfolioData = {
       {
         title: "Blood Mates",
         description:
-          "Built cross-platform blood donor app using Android WebView, PHP, and JS for real-time matching.",
+          "Blood donor app with Android WebView, PHP, and JS. Matching in real time.",
         category: "fullstack",
         icon: "fa-heartbeat",
         tags: ["Java", "Android", "PHP", "HTML", "CSS", "Bootstrap", "WebView", "JavaScript"],
@@ -598,7 +653,7 @@ export const portfolioData = {
       {
         title: "Karbar",
         description:
-          "Developed eCommerce web app with PHP backend and jQuery/Bootstrap frontend for interactive shopping.",
+          "Ecommerce site with PHP backend and jQuery Bootstrap frontend.",
         category: "fullstack",
         icon: "fa-shopping-cart",
         tags: ["PHP", "jQuery", "Bootstrap", "MySQL"],
@@ -611,7 +666,7 @@ export const portfolioData = {
       {
         title: "Shasthjito",
         description:
-          "Created medical services web app using PHP, jQuery, and Bootstrap for patient management.",
+          "Medical services web app in PHP, jQuery, Bootstrap for patient management.",
         category: "fullstack",
         icon: "fa-hospital",
         tags: ["PHP", "jQuery", "Bootstrap", "MySQL"],
@@ -624,7 +679,7 @@ export const portfolioData = {
       {
         title: "Traffic Buddy",
         description:
-          "Built Android app for real-time street condition sharing, using Java, Google Maps SDK, and REST API.",
+          "Android app for sharing street conditions live. Java, Google Maps SDK, REST API.",
         category: "mobile",
         icon: "fa-traffic-light",
         tags: ["Java", "Android", "Google Maps SDK", "Volley", "MVP"],
@@ -636,7 +691,7 @@ export const portfolioData = {
       },
       {
         title: "AustLiMS",
-        description: "Developed PHP/MySQL library management web app for university libraries.",
+        description: "PHP and MySQL library management for the university.",
         category: "fullstack",
         icon: "fa-book",
         tags: ["HTML", "CSS", "PHP", "MySQL", "Bootstrap", "CodeIgniter"],
@@ -649,7 +704,7 @@ export const portfolioData = {
       {
         title: "BlackCat Trip Organizer",
         description:
-          "Created Android app for travel budgeting and place tracking, using Java and SQLite.",
+          "Android app for trip budgets and places. Java and SQLite.",
         category: "mobile",
         icon: "fa-suitcase",
         tags: ["Java", "Android", "SQLite", "MVP", "OKHTTP"],
@@ -667,19 +722,19 @@ export const portfolioData = {
       {
         degree: "B.Sc. in Computer Science and Engineering",
         institution: "Ahsanullah University of Science and Technology",
-        period: "June 2012 – May 2016",
+        period: "June 2012 to May 2016",
         icon: "fa-university",
       },
       {
         degree: "Higher Secondary Certificate (HSC)",
         institution: "Dhaka College",
-        period: "April 2009 – May 2011",
+        period: "April 2009 to May 2011",
         icon: "fa-school",
       },
       {
         degree: "Secondary School Certificate (SSC)",
         institution: "Tanjimul Ummah Cadet Madrasah",
-        period: "January 2007 – March 2009",
+        period: "January 2007 to March 2009",
         icon: "fa-school",
       },
     ],
@@ -713,7 +768,7 @@ export const portfolioData = {
   // reference
   footer: {
     name: "Maruf Hossain",
-    title: "Senior Software Engineer",
+    title: "Forward Deployed Engineer, Senior Software Engineer",
     social: {
       linkedin: "mhtamun",
       github: "mhtamun",

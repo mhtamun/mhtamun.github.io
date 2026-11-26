@@ -32,8 +32,8 @@ const Projects = ({ data }: ProjectsProps) => {
   return (
     <section id="projects" className="py-20 md:py-28 px-4 md:px-6 border-t border-[var(--qb-line)]">
       <div className="container mx-auto">
-        <p className="qb-label mb-3 text-center">Selected work</p>
-        <h2 className="qb-section-title text-center mb-14">Featured Projects</h2>
+        <p className="qb-label mb-3 text-center">Build log</p>
+        <h2 className="qb-section-title text-center mb-14">Projects</h2>
 
         <div
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 items-stretch"
@@ -52,17 +52,17 @@ const Projects = ({ data }: ProjectsProps) => {
                   <i className={`fas ${project.icon} text-[var(--qb-muted)] text-sm mt-1`}></i>
                 </div>
                 <p className="qb-label mb-3">
-                  {project.timeline.start} — {project.timeline.end}
+                  {project.timeline.start} to {project.timeline.end}
                 </p>
                 <p className="font-ui text-sm text-[var(--qb-muted)] leading-relaxed mb-5 flex-1">
                   {project.description}
                 </p>
                 <p className="font-ui text-xs text-[var(--qb-muted)]/70 leading-relaxed mb-4">
-                  {project.tags.join(" · ")}
+                  {project.tags.join(", ")}
                 </p>
                 {project.url && (
                   <span className="font-ui text-sm text-[var(--qb-parchment)] mt-auto inline-flex items-center gap-2">
-                    Visit project <i className="fas fa-arrow-right text-[0.65rem]"></i>
+                    Open project <i className="fas fa-arrow-right text-[0.65rem]"></i>
                   </span>
                 )}
               </div>

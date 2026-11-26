@@ -2,17 +2,16 @@ import { portfolioData } from "@/data/portfolio-data";
 
 export default function PrintView() {
   function formatPeriod(period: string) {
-    // Try to extract months and years, fallback to original if not possible
-    // Handles formats like 'March 2024 – Present', 'June 2012 – May 2016', etc.
     if (!period) return "";
-    const regex = /([A-Za-z]+)?\s?(\d{4})\s?[–-]\s?([A-Za-z]+)?\s?(\d{4}|Present)/;
+    const regex =
+      /([A-Za-z]+)?\s?(\d{4})\s?(?:[–-]|to)\s?([A-Za-z]+)?\s?(\d{4}|Present)/;
     const match = period.match(regex);
     if (match) {
       const startMonth = match[1] ? match[1].slice(0, 3) : "";
       const startYear = match[2];
       const endMonth = match[3] ? match[3].slice(0, 3) : "";
       const endYear = match[4];
-      return `${startMonth ? startMonth + " " : ""}${startYear} – ${
+      return `${startMonth ? startMonth + " " : ""}${startYear} to ${
         endMonth ? endMonth + " " : ""
       }${endYear}`;
     }
@@ -151,7 +150,7 @@ export default function PrintView() {
             fontFamily: "inherit",
           }}
         >
-          Work Experience
+          Experience
         </h2>
         {portfolioData.experiences.items.map((exp, index) => (
           <div key={index} style={{ marginBottom: "8px", pageBreakInside: "avoid" }}>
@@ -198,7 +197,8 @@ export default function PrintView() {
                 ))}
                 {(exp.company === "Dynamic Solution Innovators Ltd." ||
                   exp.company === "Ahsan Technologies Ltd." ||
-                  exp.company === "Vivasoft Limited") && (
+                  exp.company === "Vivasoft Limited" ||
+                  exp.company === "TakeNow") && (
                   <li
                     key={"projects"}
                     style={{
@@ -218,7 +218,8 @@ export default function PrintView() {
                       project.company === exp.company &&
                       (exp.company === "Dynamic Solution Innovators Ltd." ||
                         exp.company === "Ahsan Technologies Ltd." ||
-                        exp.company === "Vivasoft Limited")
+                        exp.company === "Vivasoft Limited" ||
+                        exp.company === "TakeNow")
                   );
                   if (relatedProjects.length > 0) {
                     return relatedProjects.slice(0, 4).map((p, pidx) => (
@@ -299,7 +300,7 @@ export default function PrintView() {
             fontFamily: "inherit",
           }}
         >
-          Personal Projects
+          Other projects
         </h2>
         <div>
           {portfolioData.projects.items

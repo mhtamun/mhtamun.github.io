@@ -18,7 +18,7 @@ const Interests = ({ data }: InterestsProps) => {
       className="py-20 md:py-28 px-4 md:px-6 border-t border-[var(--qb-line)]"
     >
       <div className="container mx-auto">
-        <p className="qb-label mb-3 text-center">Beyond work</p>
+        <p className="qb-label mb-3 text-center">Outside work</p>
         <h2 className="qb-section-title text-center mb-14">Interests</h2>
 
         <div className="max-w-3xl mx-auto flex flex-wrap justify-center gap-x-8 gap-y-6">

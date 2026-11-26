@@ -42,12 +42,17 @@ const Summary = ({ data }: SummaryProps) => {
   return (
     <section id="summary" className="py-20 md:py-28 px-4 md:px-6 border-t border-[var(--qb-line)]">
       <div className="container mx-auto max-w-3xl">
-        <p className="qb-label mb-3 text-center">Summary</p>
-        <h2 className="qb-section-title text-center mb-12">About Me</h2>
-        <div className="animate-on-scroll">
-          <p className="font-ui text-[var(--qb-muted)] leading-relaxed text-lg md:text-xl text-center">
-            {data.textBig}
-          </p>
+        <p className="qb-label mb-3 text-center">About</p>
+        <h2 className="qb-section-title text-center mb-12">About me</h2>
+        <div className="animate-on-scroll space-y-5">
+          {data.textBig.split(/\n\n+/).map((para, index) => (
+            <p
+              key={index}
+              className="font-ui text-[var(--qb-muted)] leading-relaxed text-lg md:text-xl text-center"
+            >
+              {para}
+            </p>
+          ))}
           <div className="mt-10 flex flex-wrap justify-center gap-x-6 gap-y-3">
             {links.map((item, index) =>
               item.href ? (

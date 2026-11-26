@@ -15,8 +15,8 @@ const Skills = ({ data }: SkillsProps) => {
   return (
     <section id="skills" className="py-20 md:py-28 px-4 md:px-6 border-t border-[var(--qb-line)]">
       <div className="container mx-auto max-w-4xl">
-        <p className="qb-label mb-3 text-center">Capabilities</p>
-        <h2 className="qb-section-title text-center mb-14">Technical Skills</h2>
+        <p className="qb-label mb-3 text-center">Stack</p>
+        <h2 className="qb-section-title text-center mb-14">Skills</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
           {categories.map((category, index) => {
             const mainSkills = category.mainSkills?.map((s) => s.name) || [];
@@ -27,11 +27,11 @@ const Skills = ({ data }: SkillsProps) => {
                   {category.title}
                 </h3>
                 <p className="font-ui text-sm text-[var(--qb-muted)] leading-relaxed">
-                  {mainSkills.join(" · ")}
+                  {mainSkills.join(", ")}
                 </p>
                 {otherSkills.length > 0 && (
                   <p className="font-ui text-xs text-[var(--qb-muted)]/70 mt-2 leading-relaxed">
-                    Also: {otherSkills.join(" · ")}
+                    Also {otherSkills.join(", ")}
                   </p>
                 )}
               </div>
